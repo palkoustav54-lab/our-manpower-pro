@@ -1,0 +1,4 @@
+const requestOtp=document.getElementById('requestOtp');
+requestOtp.addEventListener('click',()=>{const n=document.getElementById('mobile').value;const p=document.getElementById('password').value;const notice=document.getElementById('loginNotice');if(!/^\\d{10}$/.test(n)||!p){notice.textContent='Enter a valid 10-digit mobile number and password. Backend authentication must be configured before an OTP can be sent.';return;}notice.textContent='Your details are entered, but OTP delivery is not enabled until the secure authentication service is connected.';});
+document.querySelectorAll('.role-tabs button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.role-tabs button').forEach(x=>x.classList.remove('active'));btn.classList.add('active');}));
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}

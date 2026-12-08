@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14263d">
+<meta name="description" content="Our Manpower Pro workforce management">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Our Manpower Pro</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">OM</div><div><strong>OUR MANPOWER PRO</strong><small>Workforce Management</small></div></div>
+    <button class="icon-btn" aria-label="Notifications" title="Notifications">♧</button>
+  </header>
+  <main>
+    <section id="loginView" class="login-wrap">
+      <div class="welcome"><span class="eyebrow">SECURE WORKSPACE</span><h1>Welcome back.</h1><p>Sign in to manage your workforce operations.</p></div>
+      <div class="panel login-panel">
+        <label for="mobile">Mobile number</label>
+        <div class="phone-field"><span>+91</span><input id="mobile" inputmode="numeric" maxlength="10" placeholder="Enter registered mobile number"></div>
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter password">
+        <button class="primary" id="requestOtp">Continue with OTP</button>
+        <p class="fine">Access is restricted to authorised personnel. User identities are not displayed on this screen.</p>
+        <p id="loginNotice" class="notice" role="status">Authentication is not connected yet. Configure the secure backend before enabling sign-in.</p>
+      </div>
+    </section>
+
+    <section id="dashboardView" hidden>
+      <div class="dash-head"><div><span class="eyebrow">OPERATIONS OVERVIEW</span><h1>Dashboard</h1><p>Live workforce information</p></div><span class="status"><i></i> Data source not connected</span></div>
+      <div class="role-tabs"><button class="active" data-role="supervisor">Supervisor view</button><button data-role="admin">Admin view</button></div>
+      <div class="metrics">
+        <article class="metric"><span>Present today</span><b>—</b><small>Awaiting live data</small></article>
+        <article class="metric"><span>Absent today</span><b>—</b><small>Awaiting live data</small></article>
+        <article class="metric"><span>On leave</span><b>—</b><small>Awaiting live data</small></article>
+        <article class="metric"><span>Departments</span><b>—</b><small>Awaiting live data</small></article>
+      </div>
+      <div class="section-title"><div><h2>Workforce modules</h2><p>Choose an operational area</p></div></div>
+      <div class="modules">
+        <button class="module"><span>▦</span><b>Attendance</b><small>Daily attendance records</small></button>
+        <button class="module"><span>♙</span><b>Employee directory</b><small>Employee details and status</small></button>
+        <button class="module"><span>⚙</span><b>Department allocation</b><small>Department and machine-wise</small></button>
+        <button class="module"><span>◷</span><b>Shift management</b><small>Shift-wise workforce</small></button>
+        <button class="module"><span>▤</span><b>Reports</b><small>Daily and monthly summaries</small></button>
+        <button class="module"><span>⇩</span><b>Export</b><small>Excel and PDF reports</small></button>
+      </div>
+      <div class="panel empty-state"><div class="empty-icon">↗</div><h3>Connect your live workforce data</h3><p>No sample figures are shown. Once the authorised API or database connection is configured, this dashboard will display actual records from your existing system.</p></div>
+    </section>
+  </main>
+  <footer>OUR MANPOWER PRO <span>•</span> Secure workforce operations</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
